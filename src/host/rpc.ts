@@ -39,7 +39,7 @@ export class StyleMemoryRpcService extends TypertRemoteService {
     ctx: any,
     private readonly service: StyleMemoryService,
   ) {
-    super(ctx, RPC_SERVICE_NAME);
+    super(ctx, 'dshStyleMemory');
   }
 
   private async invoke(
