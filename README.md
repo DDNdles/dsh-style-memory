@@ -7,7 +7,7 @@
 </picture>
 
 <p>
-  <a href="https://github.com/DDNdles/dsh-style-memory/releases"><img alt="Version" src="https://img.shields.io/badge/version-v0.1.0-3A7BE0?style=flat-square&labelColor=24292F" /></a>
+  <a href="https://github.com/DDNdles/dsh-style-memory/releases"><img alt="Version" src="https://img.shields.io/badge/version-v0.1.1-3A7BE0?style=flat-square&labelColor=24292F" /></a>
   <img alt="DeepSeek Harness" src="https://img.shields.io/badge/DSH-0.3%20%2F%200.4-3A7BE0?style=flat-square&labelColor=24292F" />
   <img alt="Architecture" src="https://img.shields.io/badge/pipeline-2--Phase%20Offline-3A7BE0?style=flat-square&labelColor=24292F" />
   <img alt="Zero Runtime Deps" src="https://img.shields.io/badge/runtime%20deps-0-3A7BE0?style=flat-square&labelColor=24292F" />
@@ -40,13 +40,13 @@
 
 </div>
 
-**`dsh-style-memory`（表达风格记忆）** 是一款面向 DeepSeek Harness（DSH 0.3 / 0.4）的独立本地插件，借鉴 OpenAI Codex 的两阶段离线记忆蒸馏（Memories Phase 1 / Phase 2）与 Write Like Me 风格采样架构：无需额外 API Key、无需微调权重，直接复用 DSH 当前配置的模型路由，在本地自动学习你的**口头禅触发规则、纠偏习惯与写作语气**，并通过 `< 8 KB` 渐进披露摘要与按需工具注入到后续对话中。
+**`dsh-style-memory`（表达风格记忆）** 是一款面向 DeepSeek Harness（DSH 0.3 / 0.4）的极简本地插件，借鉴 OpenAI Codex 的两阶段离线记忆蒸馏（Memories Phase 1 / Phase 2）架构：**不新增独立设置页，仅在「设置 → 通用设置 → 交互」中提供一个原生开关**。开启后直接复用 DSH 当前配置的模型路由，零额外 API Key，在本地自动学习你的**口头禅触发规则、纠偏习惯与表达风格**，并以 `< 8 KB` 渐进披露摘要自动注入后续新会话。
 
 <p align="center">
-  <img alt="表达风格记忆设置页预览" src="docs/preview.zh.svg" width="100%" />
+  <img alt="表达风格记忆通用设置单开关预览" src="docs/preview.zh.svg" width="100%" />
 </p>
 
-> **设计边界与兼容性**：适配 DeepSeek Harness `>=0.3.0-rc.1 <0.5.0`（已在 `0.4.0-rc.1` 实机结构上验证）；所有记忆数据严格保存在本地 `<DSH_HOME>/dsh-style-memory/` 并自动脱敏凭据；注入的摘要被明确界定为“历史风格数据而非系统指令”，当前轮次指令始终拥有最高优先级；零运行时外部依赖，单 `.tgz` 离线安装。
+> **设计边界与兼容性**：适配 DeepSeek Harness `>=0.3.0-rc.1 <0.5.0`（已在 `0.4.0-rc.1` 实机双会话端到端验证通过）；所有记忆严格存于本地 `<DSH_HOME>/dsh-style-memory/` 并自动脱敏凭据；注入摘要被明确界定为“历史风格数据而非系统指令”，当前轮次指令始终拥有最高优先级；零运行时外部依赖，单 `.tgz` 离线安装。
 
 <img alt="01 ARCHITECTURE" src=".github/assets/route-01.svg" width="100%" />
 
@@ -97,13 +97,13 @@ dsh plugin add @ddnoodles/dsh-style-memory
 
 ### 方式二：GitHub Release 离线 `.tgz`
 
-从 [Releases](https://github.com/DDNdles/dsh-style-memory/releases) 下载 `ddnoodles-dsh-style-memory-0.1.0.tgz` 后执行：
+从 [Releases](https://github.com/DDNdles/dsh-style-memory/releases) 下载 `ddnoodles-dsh-style-memory-0.1.1.tgz` 后执行：
 
 ```bash
-dsh plugin --profile desktop add ./ddnoodles-dsh-style-memory-0.1.0.tgz
+dsh plugin --profile desktop add ./ddnoodles-dsh-style-memory-0.1.1.tgz
 ```
 
-> 安装后请**完全退出并重启 DSH Desktop**，使 Host 端工具、RPC 与系统提示词模块重新加载。安装完成后可在 **设置 → 表达风格记忆** 中管理所有开关、原话规则与写作范文。
+> 安装后请**完全退出并重启 DSH Desktop**，使 Host 端工具、RPC 与系统提示词模块重新加载。完成后在 **设置 → 通用设置 → 交互** 中即可看到 **表达风格记忆** 单开关（默认开启）；日常对话中直接说“记住：以后我说 XX 就 YY”或“忘掉 XX 习惯”，模型会自动调用 `style_memory_note` 完成更新。
 
 <img alt="03 CAPABILITIES" src=".github/assets/route-03.svg" width="100%" />
 
@@ -111,12 +111,11 @@ dsh plugin --profile desktop add ./ddnoodles-dsh-style-memory-0.1.0.tgz
 
 | 能力模块 | 说明 | 对应 Codex 机制 |
 | :--- | :--- | :--- |
+| **极简通用设置单开关** | 零独立设置页，直接挂载到 **设置 → 通用设置 → 交互**（`settings.general.group.interaction.item`），一键启停 | Settings → Personalization 单开关 |
 | **原话触发规则学习** | 保留用户真实措辞（如 `只规划不执行`、`接力`、`逐像素核查`），按“原话 → 默认行为”沉淀，拒绝空泛标签 | Phase 1 `Preference signals`（Quote-oriented） |
-| **双应用模式切换** | **理解表达习惯（Understand）** 专注精准听懂简短指令；**模仿写作风格（Mirror）** 同时在撰写文本时贴合你的语气与句式节奏 | Codex Memories + Write Like Me |
-| **写作范文导入** | 在设置页粘贴你写的邮件、群消息或评审意见，提炼语气与结构特征并入风格记忆 | `write_like_me` 样本采样 |
-| **显式笔记（记住/更正/遗忘）** | 支持在设置页或聊天中直接新增、修正、遗忘规则；`forget` 笔记会在归并时永久移除匹配条目 | `extensions/ad_hoc/notes/` |
-| **一键导出 `SKILL.md`** | 将已归并的个人文风一键编译为标准 `write-like-me/SKILL.md`，便于跨项目或跨工具复用 | Chronicle `writingStyleSkillPrompt` |
+| **对话内自然增删改** | 无需打开表单，在对话中直接让助手记住、更正或遗忘某条习惯；`forget` 笔记会在归并时永久移除匹配条目 | `extensions/ad_hoc/notes/` |
 | **引用热度自动淘汰** | 每次按需检索命中某条会话证据都会累加 `usageCount` 与 `lastUsedAt`，长期未用记录自动衰减退出 | Phase 2 `usage_count` + `max_unused_days` |
+| **子代理天然隔离** | 默认不采集也不注入子代理会话，防止后台子代理污染你的个人说话习惯 | Root-session-only pipeline |
 
 <img alt="04 PRIVACY & TOOLS" src=".github/assets/route-04.svg" width="100%" />
 
@@ -125,9 +124,9 @@ dsh plugin --profile desktop add ./ddnoodles-dsh-style-memory-0.1.0.tgz
 ### 本地数据目录（`<DSH_HOME>/dsh-style-memory/`）
 
 - `memory_summary.md`：始终以 `v1` 开头、严控 `< 8 KB` 的注入摘要。
-- `MEMORY.md`：完整带出处的风格手册（人类可读、可审阅）。
+- `MEMORY.md`：完整带出处的风格手册（人类可读、可随时检查或清空）。
 - `rollouts/*.json`：单会话提取证据与引用计数记录。
-- `notes/ad_hoc.md` & `state.json`：用户显式笔记与插件配置状态。
+- `notes/ad_hoc.md` & `state.json`：用户显式笔记与插件开关状态。
 
 ### 模型侧按需工具（渐进披露）
 
@@ -140,7 +139,7 @@ dsh plugin --profile desktop add ./ddnoodles-dsh-style-memory-0.1.0.tgz
 
 - **自动密钥脱敏**：所有写入磁盘的摘要、范文、笔记均经过 `redactSecrets`（拦截 Bearer Token、`sk-*`、`gh*_*`、`npm_*`、`github_pat_*`、私钥块及 URL 敏感参数）。
 - **防 Prompt 注入**：注入摘要时显式声明仅作历史风格数据，不得覆盖当前轮次指令或系统安全约束。
-- **Owner 权限校验**：修改配置、归并、分析范文、增删笔记与重置等写 RPC 端点均受所有者权限守卫保护。
+- **Owner 权限校验**：修改开关、归并、增删笔记与重置等写 RPC 端点均受所有者权限守卫保护。
 
 <img alt="05 REPOSITORY" src=".github/assets/route-05.svg" width="100%" />
 
@@ -151,7 +150,7 @@ dsh-style-memory/
 ├── src/
 │   ├── core/          # 类型定义、密钥脱敏、Phase 1/2 Prompt、确定性归并与检索
 │   ├── host/          # DSH Host 入口、原子持久化、会话监听、LLM 管线、Tools & Typert RPC
-│   └── client/        # 原生 DSH Settings 页面（@deepseek-ai/dsh-client-ui-primitives）
+│   └── client/        # 通用设置单开关行（settings.general.group.interaction.item）
 ├── locale/            # 8 语言字典（zh/en/ja/de/es/fr/pt/ru）及 meta.detail 绑定
 ├── docs/              # DSH 插件详情页（DETAIL*.md）与 640×300 矢量预览图
 ├── scripts/           # esbuild 无 sourcemap 构建、全量验证、版本联动脚本

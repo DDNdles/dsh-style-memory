@@ -8,15 +8,13 @@ import ru from '../../locale/ru.json' with { type: 'json' };
 import zh from '../../locale/zh.json' with { type: 'json' };
 import { PLUGIN_ID } from '../core/types.js';
 import { flattenDictionary } from './locale.js';
-import { StyleMemoryIcon } from './logo.js';
-import { StyleMemorySettingsSection } from './settings.js';
+import { StyleMemoryGeneralRow } from './settings.js';
 import { STYLE_MEMORY_CSS } from './styles.js';
 
 export { RemoteCallError, rpc } from './rpc.js';
-export { StyleMemoryIcon } from './logo.js';
 
 const NS = PLUGIN_ID;
-const SECTION_ID = PLUGIN_ID;
+const GENERAL_SLOT = 'settings.general.group.interaction.item';
 export const inject = ['connection', 'locale', 'slots'];
 
 export function apply(ctx: any) {
@@ -37,31 +35,24 @@ export function apply(ctx: any) {
   ctx.effect(() => {
     if (typeof document === 'undefined') return () => {};
     const style = document.createElement('style');
-    style.dataset.plugin = SECTION_ID;
+    style.dataset.plugin = PLUGIN_ID;
     style.textContent = STYLE_MEMORY_CSS;
     document.head.append(style);
     return () => style.remove();
   });
 
   ctx.effect(() =>
-    ctx.slots.inject('settings.section', () =>
+    ctx.slots.inject(GENERAL_SLOT, () =>
       ctx.slots.register(
         {
-          name: 'settings.section',
-          id: SECTION_ID,
-          order: 25,
-          label: () => t('settings.nav'),
+          name: GENERAL_SLOT,
+          id: PLUGIN_ID,
+          order: 40,
           locale: NS,
           inject: () => ({ ctx, t }),
         },
-        StyleMemorySettingsSection,
+        StyleMemoryGeneralRow,
       ),
-    ),
-  );
-
-  ctx.effect(() =>
-    ctx.slots.inject('settings.section.icon', () =>
-      ctx.slots.register({ name: 'settings.section.icon', id: SECTION_ID, locale: NS }, StyleMemoryIcon),
     ),
   );
 }

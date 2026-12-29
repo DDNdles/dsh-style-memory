@@ -1,85 +1,12 @@
 {
   "meta": {
     "title": "スタイル記憶",
-    "description": "Codex の2段階オフライン蒸留に倣い、話し方・口癖トリガー・文体をローカルで自動学習し漸進開示で注入",
+    "description": "Codex の2段階オフライン蒸留に倣い、話し方・口癖トリガーをローカル学習（一般設定の単一スイッチに統合）",
     "detail": "docs/DETAIL.md"
   },
   "settings": {
-    "nav": "スタイル記憶",
-    "saved": "設定を保存しました",
-    "stats": {
-      "sessions": "学習済みセッション",
-      "signals": "口癖・嗜好",
-      "samples": "文体サンプル",
-      "summarySize": "要約サイズ"
-    },
-    "mode": {
-      "title": "適用モード",
-      "description": "口癖や作業習慣の理解に特化するか、文章作成時に文体まで模倣するかを選択します。",
-      "understand": "表現習慣を理解",
-      "mirror": "文体を模倣"
-    },
-    "enabled": {
-      "title": "スタイル記憶を有効化",
-      "hint": "バックグラウンド抽出とシステムプロンプト注入のマスタースイッチ。"
-    },
-    "autoLearn": {
-      "title": "ターン完了後に自動学習（Phase 1 / 2）",
-      "hint": "ルートセッションから原話ベースのシグナルを非同期抽出し、サブエージェントは除外します。"
-    },
-    "injectProfile": {
-      "title": "軽量サマリーを注入（漸進開示）",
-      "hint": "セッション開始時に 8 KB 未満の memory_summary.md のみを注入します。"
-    },
-    "subagents": {
-      "title": "サブエージェントにも適用",
-      "hint": "既定ではオフです。"
-    },
-    "actions": {
-      "consolidate": "今すぐ統合",
-      "consolidated": "グローバル統合が完了しました",
-      "exportSkill": "SKILL.md を書き出し",
-      "exported": "write-like-me/SKILL.md を生成しました",
-      "reset": "記憶をリセット",
-      "confirmReset": "すべて削除を確定",
-      "cancel": "キャンセル",
-      "resetDone": "ローカルのスタイル記憶をすべて削除しました"
-    },
-    "notes": {
-      "title": "明示的な表現ルール・メモ",
-      "description": "特定の口癖やルールを追加・修正・忘却できます。",
-      "actionLabel": "操作",
-      "actionAdd": "記憶",
-      "actionCorrect": "修正",
-      "actionForget": "忘却",
-      "quotePlaceholder": "原話フレーズ",
-      "textPlaceholder": "既定の振る舞い、または忘却対象",
-      "submit": "メモを保存",
-      "added": "メモを保存し再統合しました",
-      "removed": "メモを削除し再統合しました",
-      "remove": "削除",
-      "empty": "まだ明示的なメモはありません。"
-    },
-    "sample": {
-      "title": "文章サンプルを取り込む（Write Like Me）",
-      "description": "自分が書いたメールやチャット文を貼り付けてトーンとリズムを学習させます。",
-      "labelPlaceholder": "用途ラベル（例：週報 / レビュー）",
-      "textPlaceholder": "ご自身の文章サンプルを貼り付けてください（最大 6,000 文字）…",
-      "submit": "分析して学習",
-      "analyzed": "サンプルを分析しサマリーを更新しました"
-    },
-    "export": {
-      "title": "出力された SKILL.md（write-like-me）"
-    },
-    "preview": {
-      "title": "注入中のサマリー（memory_summary.md）",
-      "empty": "まだ統合済みのサマリーがありません。",
-      "copy": "コピー",
-      "copied": "コピー済み"
-    },
-    "rollouts": {
-      "title": "最近のセッション記録",
-      "deleted": "記録を削除し再統合しました"
-    }
+    "title": "スタイル記憶",
+    "description": "話し方・口癖トリガー・好みをローカルで自動学習し、新しいセッションに漸進開示で注入します。",
+    "error": "スタイル記憶の設定を保存できませんでした。"
   }
 }

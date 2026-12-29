@@ -30,7 +30,7 @@ export const DEFAULT_SETTINGS: StyleMemorySettings = {
   injectProfile: true,
   applyToSubagents: false,
   mode: 'understand',
-  minTurnsPerSession: 2,
+  minTurnsPerSession: 1,
   maxUnusedDays: 45,
   maxSummaryBytes: MAX_SUMMARY_BYTES,
 };

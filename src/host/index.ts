@@ -172,7 +172,7 @@ export function apply(ctx: any, config: { dataDir?: string } = {}) {
         name: SECTION_NAME,
         order,
         interpolate: false,
-        text: ({ scope }: { scope?: any }) => service.renderSystemPrompt(scope),
+        text: (assembleCtx?: any) => service.renderSystemPrompt(assembleCtx),
       }),
     'dsh-style-memory: system prompt section',
   );

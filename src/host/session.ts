@@ -20,8 +20,9 @@ export function isSubagentSession(session?: StyleMemorySession | null): boolean 
   return session.header?.origin === 'subagent' || (session.header?.delegationDepth ?? 0) > 0;
 }
 
-export function isSubagentScope(scope: any): boolean {
-  const header = scope?.session?.header ?? scope?.header;
+export function isSubagentScope(context: any): boolean {
+  const header =
+    context?.session?.header ?? context?.scope?.session?.header ?? context?.header;
   return header?.origin === 'subagent' || (header?.delegationDepth ?? 0) > 0;
 }
 
