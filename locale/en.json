@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "title": "Style Memory",
+    "description": "Codex-inspired two-phase speaking & writing style memory that learns your phrasing triggers, communication habits, and writing voice locally with progressive disclosure",
+    "detail": "docs/DETAIL.md"
+  },
+  "settings": {
+    "nav": "Style Memory",
+    "saved": "Settings saved",
+    "stats": {
+      "sessions": "Sessions learned",
+      "signals": "Phrasing triggers",
+      "samples": "Writing samples",
+      "summarySize": "Summary size"
+    },
+    "mode": {
+      "title": "Style Mode",
+      "description": "Choose whether to focus on understanding your shorthand directives or also mirror your tone and cadence when drafting prose.",
+      "understand": "Understand Phrasing",
+      "mirror": "Mirror Writing Voice"
+    },
+    "enabled": {
+      "title": "Enable Style Memory",
+      "hint": "Master switch for background style extraction and prompt injection."
+    },
+    "autoLearn": {
+      "title": "Auto-learn after completed turns (Phase 1 / 2)",
+      "hint": "Asynchronously extracts quote-oriented signals from root sessions; ignores subagents."
+    },
+    "injectProfile": {
+      "title": "Inject compact memory summary (progressive disclosure)",
+      "hint": "Injects a < 8 KB memory_summary.md at session start; deeper rollouts load on demand."
+    },
+    "subagents": {
+      "title": "Apply to subagent sessions",
+      "hint": "Off by default to keep background subagents clean and focused."
+    },
+    "actions": {
+      "consolidate": "Consolidate Now",
+      "consolidated": "Global consolidation complete",
+      "exportSkill": "Export SKILL.md",
+      "exported": "Generated reusable write-like-me/SKILL.md",
+      "reset": "Reset Memory",
+      "confirmReset": "Confirm Reset All",
+      "cancel": "Cancel",
+      "resetDone": "Cleared all local style memory"
+    },
+    "notes": {
+      "title": "Explicit Phrasing Rules & Notes",
+      "description": "Add, correct, or forget specific phrasing triggers. Forget notes prune matching claims permanently.",
+      "actionLabel": "Action",
+      "actionAdd": "Remember",
+      "actionCorrect": "Correct",
+      "actionForget": "Forget",
+      "quotePlaceholder": "Verbatim phrase (e.g. plan only, don't edit)",
+      "textPlaceholder": "Default behavior or target phrase to forget",
+      "submit": "Save Note",
+      "added": "Note saved and consolidated",
+      "removed": "Note removed and consolidated",
+      "remove": "Remove",
+      "empty": "No explicit notes yet. You can also ask the assistant in chat to remember or forget a habit."
+    },
+    "sample": {
+      "title": "Analyze Writing Sample (Write Like Me)",
+      "description": "Paste a real email, message, or note you wrote to extract tone, cadence, and structure.",
+      "labelPlaceholder": "Context label (e.g. Weekly update / PR review)",
+      "textPlaceholder": "Paste a writing sample authored by you (up to 6,000 chars)...",
+      "submit": "Analyze & Learn Sample",
+      "analyzed": "Sample analyzed and consolidated into summary"
+    },
+    "export": {
+      "title": "Exported SKILL.md (write-like-me)"
+    },
+    "preview": {
+      "title": "Injected Summary (memory_summary.md)",
+      "empty": "No consolidated style summary yet. Complete a few turns, add a note, or analyze a writing sample.",
+      "copy": "Copy",
+      "copied": "Copied"
+    },
+    "rollouts": {
+      "title": "Recent Session Rollouts",
+      "deleted": "Rollout deleted and summary re-consolidated"
+    }
+  }
+}

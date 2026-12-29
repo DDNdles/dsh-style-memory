@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "title": "Stil-Gedächtnis",
+    "description": "Zweistufiges, lokal gespeichertes Sprach- und Schreibstil-Gedächtnis im Codex-Stil mit progressiver Offenlegung",
+    "detail": "docs/DETAIL.md"
+  },
+  "settings": {
+    "nav": "Stil-Gedächtnis",
+    "saved": "Einstellungen gespeichert",
+    "stats": {
+      "sessions": "Gelernte Sitzungen",
+      "signals": "Formulierungs-Trigger",
+      "samples": "Schreibproben",
+      "summarySize": "Zusammenfassung"
+    },
+    "mode": {
+      "title": "Stil-Modus",
+      "description": "Wähle zwischen dem Verstehen deiner Kurzformeln oder dem aktiven Spiegeln deines Schreibstils.",
+      "understand": "Ausdruck verstehen",
+      "mirror": "Schreibstil spiegeln"
+    },
+    "enabled": {
+      "title": "Stil-Gedächtnis aktivieren",
+      "hint": "Hauptschalter für Extraktion und System-Prompt-Injektion."
+    },
+    "autoLearn": {
+      "title": "Nach Runden automatisch lernen (Phase 1 / 2)",
+      "hint": "Extrahiert asynchron zitatbasierte Signale aus Hauptsitzungen."
+    },
+    "injectProfile": {
+      "title": "Kompakte Zusammenfassung injizieren",
+      "hint": "Injiziert eine < 8 KB memory_summary.md beim Sitzungsstart."
+    },
+    "subagents": {
+      "title": "Auf Subagent-Sitzungen anwenden",
+      "hint": "Standardmäßig deaktiviert."
+    },
+    "actions": {
+      "consolidate": "Jetzt konsolidieren",
+      "consolidated": "Globale Konsolidierung abgeschlossen",
+      "exportSkill": "SKILL.md exportieren",
+      "exported": "write-like-me/SKILL.md erstellt",
+      "reset": "Zurücksetzen",
+      "confirmReset": "Alles löschen bestätigen",
+      "cancel": "Abbrechen",
+      "resetDone": "Lokales Stil-Gedächtnis geleert"
+    },
+    "notes": {
+      "title": "Explizite Regeln & Notizen",
+      "description": "Füge Formulierungsregeln hinzu, korrigiere oder vergiss sie dauerhaft.",
+      "actionLabel": "Aktion",
+      "actionAdd": "Merken",
+      "actionCorrect": "Korrigieren",
+      "actionForget": "Vergessen",
+      "quotePlaceholder": "Wörtliche Formulierung",
+      "textPlaceholder": "Standardverhalten oder zu vergessendes Ziel",
+      "submit": "Speichern",
+      "added": "Notiz gespeichert und konsolidiert",
+      "removed": "Notiz entfernt und konsolidiert",
+      "remove": "Entfernen",
+      "empty": "Noch keine expliziten Notizen vorhanden."
+    },
+    "sample": {
+      "title": "Schreibprobe analysieren (Write Like Me)",
+      "description": "Füge eigene Texte ein, um Tonfall, Satzrhythmus und Struktur zu erfassen.",
+      "labelPlaceholder": "Kontext (z. B. E-Mail / Review)",
+      "textPlaceholder": "Eigene Textprobe einfügen (bis 6.000 Zeichen)...",
+      "submit": "Analysieren & lernen",
+      "analyzed": "Probe analysiert und integriert"
+    },
+    "export": {
+      "title": "Exportierte SKILL.md (write-like-me)"
+    },
+    "preview": {
+      "title": "Injizierte Zusammenfassung (memory_summary.md)",
+      "empty": "Noch keine konsolidierte Zusammenfassung vorhanden.",
+      "copy": "Kopieren",
+      "copied": "Kopiert"
+    },
+    "rollouts": {
+      "title": "Letzte Sitzungs-Rollouts",
+      "deleted": "Rollout gelöscht und neu konsolidiert"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "title": "Mémoire de style",
+    "description": "Mémoire locale en deux phases inspirée de Codex pour apprendre vos formulations, raccourcis et style rédactionnel",
+    "detail": "docs/DETAIL.md"
+  },
+  "settings": {
+    "nav": "Mémoire de style",
+    "saved": "Paramètres enregistrés",
+    "stats": {
+      "sessions": "Sessions apprises",
+      "signals": "Formulations",
+      "samples": "Extraits",
+      "summarySize": "Taille résumé"
+    },
+    "mode": {
+      "title": "Mode de style",
+      "description": "Choisissez entre comprendre vos formulations ou également imiter votre ton rédactionnel.",
+      "understand": "Comprendre mon style",
+      "mirror": "Imiter ma plume"
+    },
+    "enabled": {
+      "title": "Activer la mémoire de style",
+      "hint": "Interrupteur principal pour l'apprentissage et l'injection."
+    },
+    "autoLearn": {
+      "title": "Apprentissage automatique après les tours",
+      "hint": "Extrait de manière asynchrone les formulations des sessions principales."
+    },
+    "injectProfile": {
+      "title": "Injecter le résumé compact",
+      "hint": "Injecte memory_summary.md (< 8 Ko) au démarrage de la session."
+    },
+    "subagents": {
+      "title": "Appliquer aux sous-agents",
+      "hint": "Désactivé par défaut."
+    },
+    "actions": {
+      "consolidate": "Consolider maintenant",
+      "consolidated": "Consolidation globale terminée",
+      "exportSkill": "Exporter SKILL.md",
+      "exported": "write-like-me/SKILL.md généré",
+      "reset": "Réinitialiser",
+      "confirmReset": "Confirmer la suppression",
+      "cancel": "Annuler",
+      "resetDone": "Mémoire de style effacée"
+    },
+    "notes": {
+      "title": "Règles explicites et notes",
+      "description": "Ajoutez, corrigez ou oubliez une habitude d'expression.",
+      "actionLabel": "Action",
+      "actionAdd": "Retenir",
+      "actionCorrect": "Corriger",
+      "actionForget": "Oublier",
+      "quotePlaceholder": "Formulation exacte",
+      "textPlaceholder": "Comportement par défaut ou cible à oublier",
+      "submit": "Enregistrer",
+      "added": "Note enregistrée et consolidée",
+      "removed": "Note supprimée et consolidée",
+      "remove": "Supprimer",
+      "empty": "Aucune note explicite pour le moment."
+    },
+    "sample": {
+      "title": "Analyser un extrait (Write Like Me)",
+      "description": "Collez un texte rédigé par vos soins pour en extraire le ton et la cadence.",
+      "labelPlaceholder": "Contexte (ex. E-mail / Revue)",
+      "textPlaceholder": "Collez un échantillon de votre écriture (jusqu'à 6 000 caractères)...",
+      "submit": "Analyser et apprendre",
+      "analyzed": "Extrait analysé et consolidé"
+    },
+    "export": {
+      "title": "SKILL.md exporté (write-like-me)"
+    },
+    "preview": {
+      "title": "Résumé injecté (memory_summary.md)",
+      "empty": "Aucun résumé consolidé pour l'instant.",
+      "copy": "Copier",
+      "copied": "Copié"
+    },
+    "rollouts": {
+      "title": "Sessions récentes",
+      "deleted": "Session supprimée et reconsolidée"
+    }
+  }
+}

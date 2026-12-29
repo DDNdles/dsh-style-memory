@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "title": "表达风格记忆",
+    "description": "仿 Codex 两阶段离线蒸馏架构，本地自动学习你的说话方式、口头禅触发规则与写作范文，支持渐进披露注入与 SKILL.md 导出",
+    "detail": "docs/DETAIL.zh.md"
+  },
+  "settings": {
+    "nav": "表达风格记忆",
+    "saved": "已保存设置",
+    "stats": {
+      "sessions": "已学习会话",
+      "signals": "口头禅 / 偏好",
+      "samples": "写作范文",
+      "summarySize": "摘要体积"
+    },
+    "mode": {
+      "title": "应用模式",
+      "description": "选择仅精准理解你的口头禅与协作习惯，或同时在撰写文本时模仿你的语气与文风。",
+      "understand": "理解表达习惯",
+      "mirror": "模仿写作风格"
+    },
+    "enabled": {
+      "title": "启用表达风格记忆",
+      "hint": "主开关，关闭后暂停后台提取与系统提示词注入。"
+    },
+    "autoLearn": {
+      "title": "对话结束后自动学习（Phase 1 / 2）",
+      "hint": "在根会话轮次完成后异步提取高信号原话与纠偏，自动忽略子代理会话。"
+    },
+    "injectProfile": {
+      "title": "注入紧凑风格摘要（渐进披露）",
+      "hint": "会话启动时注入 < 8 KB 的 memory_summary.md，其余细节按需通过工具检索。"
+    },
+    "subagents": {
+      "title": "同步应用于子代理会话",
+      "hint": "默认关闭，避免干扰后台子代理的独立指令。"
+    },
+    "actions": {
+      "consolidate": "立即归并整理",
+      "consolidated": "已完成全局归并整理",
+      "exportSkill": "导出为 SKILL.md",
+      "exported": "已生成可复用的 write-like-me/SKILL.md",
+      "reset": "清空记忆",
+      "confirmReset": "确认清空全部",
+      "cancel": "取消",
+      "resetDone": "已清空所有本地风格记忆"
+    },
+    "notes": {
+      "title": "显式表达规则与纠偏笔记",
+      "description": "直接添加、更正或遗忘某条口头禅规则；“遗忘”会彻底移除对应条目并阻止旧摘要复活。",
+      "actionLabel": "操作类型",
+      "actionAdd": "记住",
+      "actionCorrect": "更正",
+      "actionForget": "遗忘",
+      "quotePlaceholder": "原话 / 口头禅（如：只规划不执行）",
+      "textPlaceholder": "对应默认行为或遗忘目标（如：只输出方案，不改文件）",
+      "submit": "写入笔记",
+      "added": "已写入笔记并重新归并",
+      "removed": "已移除笔记并重新归并",
+      "remove": "移除",
+      "empty": "暂无显式笔记，也可在对话中直接让助手调用 style_memory_note 记住或忘掉习惯。"
+    },
+    "sample": {
+      "title": "导入写作范文（Write Like Me）",
+      "description": "粘贴你平时写的邮件、群消息或文档片段，提炼句式节奏与语气特征并入风格记忆。",
+      "labelPlaceholder": "范文场景标签（如：周报 / 群聊回复 / 评审意见）",
+      "textPlaceholder": "粘贴一段你本人写的真实文本（最多 6000 字）……",
+      "submit": "分析并学习范文",
+      "analyzed": "已完成范文风格提取并更新摘要"
+    },
+    "export": {
+      "title": "导出的 SKILL.md（write-like-me）"
+    },
+    "preview": {
+      "title": "当前注入摘要（memory_summary.md）",
+      "empty": "尚无已归并的风格摘要。完成几轮对话、写入笔记或导入范文后将在此展示。",
+      "copy": "复制",
+      "copied": "已复制"
+    },
+    "rollouts": {
+      "title": "近期会话证据记录",
+      "deleted": "已删除该条会话证据并重新归并"
+    }
+  }
+}

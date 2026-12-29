@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "title": "Memória de Estilo",
+    "description": "Memória local em duas fases inspirada no Codex para aprender suas expressões, atalhos e voz de escrita com divulgação progressiva",
+    "detail": "docs/DETAIL.md"
+  },
+  "settings": {
+    "nav": "Memória de Estilo",
+    "saved": "Configurações salvas",
+    "stats": {
+      "sessions": "Sessões aprendidas",
+      "signals": "Gatilhos de frase",
+      "samples": "Amostras",
+      "summarySize": "Tamanho resumo"
+    },
+    "mode": {
+      "title": "Modo de estilo",
+      "description": "Escolha entre entender suas expressões curtas ou também espelhar seu tom de escrita.",
+      "understand": "Entender expressões",
+      "mirror": "Espelhar minha escrita"
+    },
+    "enabled": {
+      "title": "Ativar Memória de Estilo",
+      "hint": "Chave principal para aprendizado em segundo plano e injeção."
+    },
+    "autoLearn": {
+      "title": "Aprender automaticamente após turnos",
+      "hint": "Extrai sinais baseados em citações das sessões principais."
+    },
+    "injectProfile": {
+      "title": "Injetar resumo compacto",
+      "hint": "Injeta memory_summary.md (< 8 KB) no início da sessão."
+    },
+    "subagents": {
+      "title": "Aplicar a subagentes",
+      "hint": "Desativado por padrão."
+    },
+    "actions": {
+      "consolidate": "Consolidar agora",
+      "consolidated": "Consolidação concluída",
+      "exportSkill": "Exportar SKILL.md",
+      "exported": "write-like-me/SKILL.md gerado",
+      "reset": "Limpar memória",
+      "confirmReset": "Confirmar limpeza total",
+      "cancel": "Cancelar",
+      "resetDone": "Memória de estilo limpa"
+    },
+    "notes": {
+      "title": "Regras explícitas e notas",
+      "description": "Adicione, corrija ou esqueça regras de expressão.",
+      "actionLabel": "Ação",
+      "actionAdd": "Lembrar",
+      "actionCorrect": "Corrigir",
+      "actionForget": "Esquecer",
+      "quotePlaceholder": "Frase literal",
+      "textPlaceholder": "Comportamento padrão ou alvo a esquecer",
+      "submit": "Salvar nota",
+      "added": "Nota salva e consolidada",
+      "removed": "Nota removida e consolidada",
+      "remove": "Remover",
+      "empty": "Nenhuma nota explícita ainda."
+    },
+    "sample": {
+      "title": "Analisar amostra de escrita (Write Like Me)",
+      "description": "Cole um texto seu para extrair tom, ritmo e estrutura.",
+      "labelPlaceholder": "Rótulo (ex.: E-mail / Review)",
+      "textPlaceholder": "Cole uma amostra escrita por você (até 6.000 caracteres)...",
+      "submit": "Analisar e aprender",
+      "analyzed": "Amostra analisada e consolidada"
+    },
+    "export": {
+      "title": "SKILL.md exportado (write-like-me)"
+    },
+    "preview": {
+      "title": "Resumo injetado (memory_summary.md)",
+      "empty": "Nenhum resumo consolidado ainda.",
+      "copy": "Copiar",
+      "copied": "Copiado"
+    },
+    "rollouts": {
+      "title": "Sessões recentes",
+      "deleted": "Registro excluído e reconsolidado"
+    }
+  }
+}

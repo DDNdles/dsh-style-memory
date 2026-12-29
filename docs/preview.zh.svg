@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <rect width="640" height="300" rx="14" fill="#F5F6FC" />
+
+  <!-- Left DSH Settings Sidebar -->
+  <rect x="18" y="18" width="132" height="264" rx="12" fill="#FFFFFF" stroke="#E4E8F5" />
+  <circle cx="34" cy="36" r="5" fill="#3A7BE0" />
+  <text x="45" y="40" fill="#0F172A" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="700">设置 · Settings</text>
+  <rect x="28" y="54" width="112" height="22" rx="6" fill="#F8FAFC" />
+  <text x="38" y="69" fill="#64748B" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="10.5">通用设置</text>
+  <rect x="28" y="80" width="112" height="22" rx="6" fill="#F8FAFC" />
+  <text x="38" y="95" fill="#64748B" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="10.5">输出风格</text>
+  <!-- Highlighted active nav item -->
+  <rect x="28" y="106" width="112" height="26" rx="7" fill="#EFF6FF" stroke="#3A7BE0" stroke-width="1.2" />
+  <text x="38" y="123" fill="#1D4ED8" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="10.8" font-weight="600">表达风格记忆</text>
+  <rect x="28" y="138" width="112" height="22" rx="6" fill="#F8FAFC" />
+  <text x="38" y="153" fill="#64748B" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="10.5">技能管理</text>
+  <rect x="28" y="164" width="112" height="22" rx="6" fill="#F8FAFC" />
+  <text x="38" y="179" fill="#64748B" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="10.5">归档管理</text>
+
+  <!-- Sidebar footer mode badge -->
+  <rect x="28" y="238" width="112" height="32" rx="8" fill="#F8FAFC" stroke="#E5E9F5" />
+  <text x="36" y="252" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="8.8">Phase 1 → Phase 2</text>
+  <text x="36" y="264" fill="#1D4ED8" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="9" font-weight="600">本地渐进披露 · &lt;8KB</text>
+
+  <!-- Right Main Settings Pane -->
+  <rect x="162" y="18" width="460" height="264" rx="12" fill="#FFFFFF" stroke="#D5DFF8" stroke-width="1.4" />
+
+  <!-- Header bar -->
+  <text x="180" y="42" fill="#0F172A" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="700">表达风格记忆 · Style Memory</text>
+  <!-- Mode Segmented Control -->
+  <rect x="448" y="26" width="158" height="24" rx="7" fill="#F1F5F9" />
+  <rect x="450" y="28" width="76" height="20" rx="5.5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8" />
+  <text x="462" y="41.5" fill="#0F172A" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="9.5" font-weight="600">理解表达</text>
+  <text x="537" y="41.5" fill="#64748B" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="9.5">模仿文风</text>
+
+  <!-- 4 KPI cards -->
+  <rect x="180" y="58" width="100" height="44" rx="8" fill="#F8FAFC" stroke="#E5E9F5" />
+  <text x="190" y="77" fill="#0F172A" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">12</text>
+  <text x="190" y="93" fill="#64748B" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="9.2">已学习会话</text>
+
+  <rect x="288" y="58" width="100" height="44" rx="8" fill="#F8FAFC" stroke="#E5E9F5" />
+  <text x="298" y="77" fill="#1D4ED8" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">18</text>
+  <text x="298" y="93" fill="#64748B" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="9.2">原话触发规则</text>
+
+  <rect x="396" y="58" width="100" height="44" rx="8" fill="#F8FAFC" stroke="#E5E9F5" />
+  <text x="406" y="77" fill="#0F172A" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">4</text>
+  <text x="406" y="93" fill="#64748B" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="9.2">写作范文样本</text>
+
+  <rect x="504" y="58" width="102" height="44" rx="8" fill="#F8FAFC" stroke="#E5E9F5" />
+  <text x="514" y="77" fill="#0F172A" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">2.4 KB</text>
+  <text x="514" y="93" fill="#64748B" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="9.2">摘要注入体积</text>
+
+  <!-- Toggles strip -->
+  <rect x="180" y="112" width="426" height="32" rx="8" fill="#FFFFFF" stroke="#E5E9F5" />
+  <text x="192" y="132" fill="#0F172A" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="500">轮次结束自动学习 (Phase 1/2)</text>
+  <rect x="352" y="121" width="26" height="14" rx="7" fill="#0F172A" />
+  <circle cx="371" cy="128" r="5" fill="#FFFFFF" />
+  <text x="394" y="132" fill="#0F172A" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="500">注入紧凑摘要</text>
+  <rect x="468" y="121" width="26" height="14" rx="7" fill="#0F172A" />
+  <circle cx="487" cy="128" r="5" fill="#FFFFFF" />
+  <rect x="514" y="118" width="82" height="20" rx="6" fill="#3A7BE0" />
+  <text x="526" y="131.5" fill="#FFFFFF" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="9.4" font-weight="600">立即归并整理</text>
+
+  <!-- Quote-oriented Phrasing Rules Card -->
+  <rect x="180" y="154" width="234" height="114" rx="9" fill="#F8FAFC" stroke="#E5E9F5" />
+  <text x="192" y="172" fill="#0F172A" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="700">原话触发规则 · Phrasing Triggers</text>
+
+  <rect x="190" y="182" width="214" height="24" rx="6" fill="#FFFFFF" stroke="#E2E8F0" />
+  <rect x="196" y="188" width="28" height="12" rx="6" fill="#EFF6FF" />
+  <text x="200" y="197" fill="#1D4ED8" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="7.8" font-weight="600">记住</text>
+  <text x="229" y="197.5" fill="#0F172A" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="9">“只规划不执行” → 只出方案不改代码</text>
+
+  <rect x="190" y="211" width="214" height="24" rx="6" fill="#FFFFFF" stroke="#E2E8F0" />
+  <rect x="196" y="217" width="28" height="12" rx="6" fill="#EFF6FF" />
+  <text x="200" y="226" fill="#1D4ED8" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="7.8" font-weight="600">原话</text>
+  <text x="229" y="226.5" fill="#0F172A" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="9">“接力” → 承接上次状态，不重来</text>
+
+  <rect x="190" y="240" width="214" height="20" rx="6" fill="#FFFFFF" stroke="#E2E8F0" />
+  <rect x="196" y="244" width="28" height="12" rx="6" fill="#FEF2F2" />
+  <text x="200" y="253" fill="#DC2626" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="7.8" font-weight="600">遗忘</text>
+  <text x="229" y="253.5" fill="#64748B" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="8.8">永久移除指定习惯且不复活</text>
+
+  <!-- Live memory_summary.md Preview -->
+  <rect x="424" y="154" width="182" height="114" rx="9" fill="#0F172A" />
+  <text x="436" y="172" fill="#93C5FD" font-family="ui-monospace,Consolas,monospace" font-size="9.2" font-weight="700">memory_summary.md</text>
+  <text x="436" y="188" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="8.6">v1</text>
+  <text x="436" y="202" fill="#60A5FA" font-family="ui-monospace,Consolas,monospace" font-size="8.6">## User Voice Profile</text>
+  <text x="436" y="216" fill="#E2E8F0" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="8.6">- 中文直接表达，重视觉实证</text>
+  <text x="436" y="232" fill="#60A5FA" font-family="ui-monospace,Consolas,monospace" font-size="8.6">## Phrasing &amp; Triggers</text>
+  <text x="436" y="246" fill="#E2E8F0" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="8.6">- "逐像素核查" → 前后渲染对照</text>
+  <text x="436" y="260" fill="#94A3B8" font-family="ui-monospace,Consolas,monospace" font-size="8.2">Export: write-like-me/SKILL.md</text>
+</svg>

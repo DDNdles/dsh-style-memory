@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "title": "Memoria de estilo",
+    "description": "Memoria local de dos fases inspirada en Codex que aprende tus expresiones, atajos y tono de escritura con divulgación progresiva",
+    "detail": "docs/DETAIL.md"
+  },
+  "settings": {
+    "nav": "Memoria de estilo",
+    "saved": "Configuración guardada",
+    "stats": {
+      "sessions": "Sesiones aprendidas",
+      "signals": "Expresiones clave",
+      "samples": "Muestras de texto",
+      "summarySize": "Tamaño resumen"
+    },
+    "mode": {
+      "title": "Modo de estilo",
+      "description": "Elige entre comprender tus instrucciones breves o también imitar tu tono al redactar.",
+      "understand": "Entender expresiones",
+      "mirror": "Imitar mi estilo"
+    },
+    "enabled": {
+      "title": "Activar memoria de estilo",
+      "hint": "Interruptor principal para extracción en segundo plano e inyección."
+    },
+    "autoLearn": {
+      "title": "Aprender automáticamente tras cada turno",
+      "hint": "Extrae señales con citas literales de sesiones principales."
+    },
+    "injectProfile": {
+      "title": "Inyectar resumen compacto",
+      "hint": "Inyecta un memory_summary.md < 8 KB al iniciar sesión."
+    },
+    "subagents": {
+      "title": "Aplicar a subagentes",
+      "hint": "Desactivado por defecto."
+    },
+    "actions": {
+      "consolidate": "Consolidar ahora",
+      "consolidated": "Consolidación completada",
+      "exportSkill": "Exportar SKILL.md",
+      "exported": "write-like-me/SKILL.md generado",
+      "reset": "Restablecer",
+      "confirmReset": "Confirmar borrado total",
+      "cancel": "Cancelar",
+      "resetDone": "Memoria de estilo borrada"
+    },
+    "notes": {
+      "title": "Reglas explícitas y notas",
+      "description": "Añade, corrige u olvida hábitos de expresión concretos.",
+      "actionLabel": "Acción",
+      "actionAdd": "Recordar",
+      "actionCorrect": "Corregir",
+      "actionForget": "Olvidar",
+      "quotePlaceholder": "Frase literal",
+      "textPlaceholder": "Comportamiento esperado o regla a olvidar",
+      "submit": "Guardar nota",
+      "added": "Nota guardada y consolidada",
+      "removed": "Nota eliminada y consolidada",
+      "remove": "Eliminar",
+      "empty": "Aún no hay notas explícitas."
+    },
+    "sample": {
+      "title": "Analizar muestra de escritura (Write Like Me)",
+      "description": "Pega un texto escrito por ti para extraer tono, ritmo y estructura.",
+      "labelPlaceholder": "Etiqueta (p. ej. Correo / Revisión)",
+      "textPlaceholder": "Pega una muestra escrita por ti (hasta 6.000 caracteres)...",
+      "submit": "Analizar y aprender",
+      "analyzed": "Muestra analizada y consolidada"
+    },
+    "export": {
+      "title": "SKILL.md exportado (write-like-me)"
+    },
+    "preview": {
+      "title": "Resumen inyectado (memory_summary.md)",
+      "empty": "Todavía no hay un resumen consolidado.",
+      "copy": "Copiar",
+      "copied": "Copiado"
+    },
+    "rollouts": {
+      "title": "Sesiones recientes",
+      "deleted": "Registro eliminado y consolidado"
+    }
+  }
+}
